@@ -1,0 +1,67 @@
+@bg-color: #222831;
+@heading-color: #00ADB5;
+@text-color: #EEEEEE;
+
+.center(@direction: row, @justify: center, @align: center){
+    display: flex;
+    flex-direction: @direction;
+    justify-content: @justify;
+    align-items: @align;
+}
+
+.footer{
+    padding: 50px 150px 10px 150px;
+    height: auto;
+    background-color: @bg-color;
+
+    h3{
+        color: @text-color;
+    }
+
+    .img{
+        .center(row, start, center);
+        gap: 15px;
+        margin: 15px 0px;
+
+        .google-img{
+            width: 125px;
+            cursor: pointer;
+        }
+
+        .apple-img{
+            width: 125px;
+            cursor: pointer;
+        }
+    }
+
+    .footer-nav-sec{
+        .center(row, space-between, start);
+
+        div{
+            width: 400px;
+            height: auto;
+            padding: 25px;
+
+            h4{
+                color: @heading-color;
+            }
+
+            ul{
+                li{
+                    list-style: none;
+                    margin: 10px;
+
+                    a{
+                        text-decoration: none;
+                        color: @text-color;
+
+                        h6{
+                            font-size: 0.8rem;
+                            font-weight: 500;
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

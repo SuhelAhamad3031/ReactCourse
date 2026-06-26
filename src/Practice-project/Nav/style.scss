@@ -1,0 +1,94 @@
+$margin-zero: 0;
+$bg-color: #393E46;
+$heading-color: #00ADB5;
+$text-color: #EEEEEE;
+
+@mixin center($direction: column, $justify: center, $align: center) {
+    display: flex;
+    flex-direction: $direction;
+    justify-content: $justify;
+    align-items: $align;
+}
+
+* {
+    margin: $margin-zero;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+.nav {
+    height: auto;
+    padding: 15px 150px;
+    border: 1px solid $text-color;
+    background-color: $bg-color;
+    position: sticky;
+    top: 0px;
+    z-index: 100;
+
+    .nav-content {
+        @include center(row, start, center);
+
+        h1 {
+            font-size: 30px;
+            font-weight: 700;
+            color: #00ADB5;
+            margin: $margin-zero;
+            cursor: pointer;
+        }
+
+        ul {
+            width: 200px;
+            padding: 0px 50px;
+            list-style: none;
+            @include center(row, space-between, center);
+
+            a {
+                color: $text-color;
+                font-size: 18px;
+                text-decoration: none;
+            }
+        }
+
+        .search{
+            margin-left: auto;
+            color: $text-color;
+            border: 1px solid $text-color;
+            border-radius: 8px;
+            padding: 5px 8px;
+            @include center(row, space-between, center);
+            gap: 10px;
+            cursor: pointer;
+
+            i{
+                color: $text-color;
+            }
+
+            input{
+                border: none;
+                outline: none;
+                background-color: transparent;
+                font-size: 13px;
+            }
+        }
+
+        button{
+            background-color: transparent;
+            border: 1px solid $heading-color;
+            padding: 7.5px 10px;
+            outline: none;
+            border-radius: 8px;
+            color: $heading-color;
+            font-weight: 700;
+            margin-left: 20px;
+            text-transform: uppercase;
+            cursor: pointer;
+
+            &:hover{
+                background-color: $heading-color;
+                color: $text-color;
+                transition: 0.5s ease;
+            }
+        }
+    }
+}

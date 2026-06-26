@@ -1,0 +1,505 @@
+{
+  "users": [
+    {
+      "id": "U001",
+      "name": "Aarav Sharma",
+      "email": "aarav.sharma@gmail.com"
+    },
+    {
+      "id": "U002",
+      "name": "Vivaan Patel",
+      "email": "vivaan.patel@gmail.com"
+    },
+    {
+      "id": "U003",
+      "name": "Aditya Verma",
+      "email": "aditya.verma@gmail.com"
+    },
+    {
+      "id": "U004",
+      "name": "Sai Krishna",
+      "email": "sai.krishna@gmail.com"
+    },
+    {
+      "id": "U005",
+      "name": "Rahul Kumar",
+      "email": "rahul.kumar@gmail.com"
+    },
+    {
+      "id": "U006",
+      "name": "Priya Reddy",
+      "email": "priya.reddy@gmail.com"
+    },
+    {
+      "id": "U007",
+      "name": "Anjali Singh",
+      "email": "anjali.singh@gmail.com"
+    },
+    {
+      "id": "U008",
+      "name": "Sneha Gupta",
+      "email": "sneha.gupta@gmail.com"
+    },
+    {
+      "id": "U009",
+      "name": "Kavya Nair",
+      "email": "kavya.nair@gmail.com"
+    },
+    {
+      "id": "U010",
+      "name": "Pooja Yadav",
+      "email": "pooja.yadav@gmail.com"
+    },
+    {
+      "id": "U011",
+      "name": "Rohan Mehta",
+      "email": "rohan.mehta@gmail.com"
+    },
+    {
+      "id": "U012",
+      "name": "Arjun Rao",
+      "email": "arjun.rao@gmail.com"
+    },
+    {
+      "id": "U013",
+      "name": "Nikhil Jain",
+      "email": "nikhil.jain@gmail.com"
+    },
+    {
+      "id": "U014",
+      "name": "Manoj Kumar",
+      "email": "manoj.kumar@gmail.com"
+    },
+    {
+      "id": "U015",
+      "name": "Deepak Sharma",
+      "email": "deepak.sharma@gmail.com"
+    },
+    {
+      "id": "U016",
+      "name": "Aisha Khan",
+      "email": "aisha.khan@gmail.com"
+    },
+    {
+      "id": "U017",
+      "name": "Neha Agarwal",
+      "email": "neha.agarwal@gmail.com"
+    },
+    {
+      "id": "U018",
+      "name": "Ritika Das",
+      "email": "ritika.das@gmail.com"
+    },
+    {
+      "id": "U019",
+      "name": "Meera Joshi",
+      "email": "meera.joshi@gmail.com"
+    },
+    {
+      "id": "U020",
+      "name": "Divya Kapoor",
+      "email": "divya.kapoor@gmail.com"
+    },
+    {
+      "id": "U021",
+      "name": "Suresh Babu",
+      "email": "suresh.babu@gmail.com"
+    },
+    {
+      "id": "U022",
+      "name": "Kiran Kumar",
+      "email": "kiran.kumar@gmail.com"
+    },
+    {
+      "id": "U023",
+      "name": "Vijay Reddy",
+      "email": "vijay.reddy@gmail.com"
+    },
+    {
+      "id": "U024",
+      "name": "Harsha Vardhan",
+      "email": "harsha.vardhan@gmail.com"
+    },
+    {
+      "id": "U025",
+      "name": "Lokesh Kumar",
+      "email": "lokesh.kumar@gmail.com"
+    },
+    {
+      "id": "U026",
+      "name": "Akash Singh",
+      "email": "akash.singh@gmail.com"
+    },
+    {
+      "id": "U027",
+      "name": "Varun Teja",
+      "email": "varun.teja@gmail.com"
+    },
+    {
+      "id": "U028",
+      "name": "Abhishek Roy",
+      "email": "abhishek.roy@gmail.com"
+    },
+    {
+      "id": "U029",
+      "name": "Rakesh Gupta",
+      "email": "rakesh.gupta@gmail.com"
+    },
+    {
+      "id": "U030",
+      "name": "Tarun Kumar",
+      "email": "tarun.kumar@gmail.com"
+    },
+    {
+      "id": "U031",
+      "name": "Naveen Reddy",
+      "email": "naveen.reddy@gmail.com"
+    },
+    {
+      "id": "U032",
+      "name": "Sanjay Kumar",
+      "email": "sanjay.kumar@gmail.com"
+    },
+    {
+      "id": "U033",
+      "name": "Ajay Kumar",
+      "email": "ajay.kumar@gmail.com"
+    },
+    {
+      "id": "U034",
+      "name": "Pradeep Kumar",
+      "email": "pradeep.kumar@gmail.com"
+    },
+    {
+      "id": "U035",
+      "name": "Mahesh Babu",
+      "email": "mahesh.babu@gmail.com"
+    },
+    {
+      "id": "U036",
+      "name": "Tejaswini Rao",
+      "email": "tejaswini.rao@gmail.com"
+    },
+    {
+      "id": "U037",
+      "name": "Bhavana Reddy",
+      "email": "bhavana.reddy@gmail.com"
+    },
+    {
+      "id": "U038",
+      "name": "Keerthana Nair",
+      "email": "keerthana.nair@gmail.com"
+    },
+    {
+      "id": "U039",
+      "name": "Shreya Gupta",
+      "email": "shreya.gupta@gmail.com"
+    },
+    {
+      "id": "U040",
+      "name": "Ishita Sharma",
+      "email": "ishita.sharma@gmail.com"
+    },
+    {
+      "id": "U041",
+      "name": "Yash Patel",
+      "email": "yash.patel@gmail.com"
+    },
+    {
+      "id": "U042",
+      "name": "Krishna Chaitanya",
+      "email": "krishna.chaitanya@gmail.com"
+    },
+    {
+      "id": "U043",
+      "name": "Pranav Verma",
+      "email": "pranav.verma@gmail.com"
+    },
+    {
+      "id": "U044",
+      "name": "Siddharth Rao",
+      "email": "siddharth.rao@gmail.com"
+    },
+    {
+      "id": "U045",
+      "name": "Karthik Reddy",
+      "email": "karthik.reddy@gmail.com"
+    },
+    {
+      "id": "U046",
+      "name": "Madhuri Singh",
+      "email": "madhuri.singh@gmail.com"
+    },
+    {
+      "id": "U047",
+      "name": "Anusha Reddy",
+      "email": "anusha.reddy@gmail.com"
+    },
+    {
+      "id": "U048",
+      "name": "Lavanya Gupta",
+      "email": "lavanya.gupta@gmail.com"
+    },
+    {
+      "id": "U049",
+      "name": "Reshma Khan",
+      "email": "reshma.khan@gmail.com"
+    },
+    {
+      "id": "U050",
+      "name": "Swathi Nair",
+      "email": "swathi.nair@gmail.com"
+    },
+    {
+      "id": "U051",
+      "name": "User 51",
+      "email": "user51@gmail.com"
+    },
+    {
+      "id": "U052",
+      "name": "User 52",
+      "email": "user52@gmail.com"
+    },
+    {
+      "id": "U053",
+      "name": "User 53",
+      "email": "user53@gmail.com"
+    },
+    {
+      "id": "U054",
+      "name": "User 54",
+      "email": "user54@gmail.com"
+    },
+    {
+      "id": "U055",
+      "name": "User 55",
+      "email": "user55@gmail.com"
+    },
+    {
+      "id": "U056",
+      "name": "User 56",
+      "email": "user56@gmail.com"
+    },
+    {
+      "id": "U057",
+      "name": "User 57",
+      "email": "user57@gmail.com"
+    },
+    {
+      "id": "U058",
+      "name": "User 58",
+      "email": "user58@gmail.com"
+    },
+    {
+      "id": "U059",
+      "name": "User 59",
+      "email": "user59@gmail.com"
+    },
+    {
+      "id": "U060",
+      "name": "User 60",
+      "email": "user60@gmail.com"
+    },
+    {
+      "id": "U061",
+      "name": "User 61",
+      "email": "user61@gmail.com"
+    },
+    {
+      "id": "U062",
+      "name": "User 62",
+      "email": "user62@gmail.com"
+    },
+    {
+      "id": "U063",
+      "name": "User 63",
+      "email": "user63@gmail.com"
+    },
+    {
+      "id": "U064",
+      "name": "User 64",
+      "email": "user64@gmail.com"
+    },
+    {
+      "id": "U065",
+      "name": "User 65",
+      "email": "user65@gmail.com"
+    },
+    {
+      "id": "U066",
+      "name": "User 66",
+      "email": "user66@gmail.com"
+    },
+    {
+      "id": "U067",
+      "name": "User 67",
+      "email": "user67@gmail.com"
+    },
+    {
+      "id": "U068",
+      "name": "User 68",
+      "email": "user68@gmail.com"
+    },
+    {
+      "id": "U069",
+      "name": "User 69",
+      "email": "user69@gmail.com"
+    },
+    {
+      "id": "U070",
+      "name": "User 70",
+      "email": "user70@gmail.com"
+    },
+    {
+      "id": "U071",
+      "name": "User 71",
+      "email": "user71@gmail.com"
+    },
+    {
+      "id": "U072",
+      "name": "User 72",
+      "email": "user72@gmail.com"
+    },
+    {
+      "id": "U073",
+      "name": "User 73",
+      "email": "user73@gmail.com"
+    },
+    {
+      "id": "U074",
+      "name": "User 74",
+      "email": "user74@gmail.com"
+    },
+    {
+      "id": "U075",
+      "name": "User 75",
+      "email": "user75@gmail.com"
+    },
+    {
+      "id": "U076",
+      "name": "User 76",
+      "email": "user76@gmail.com"
+    },
+    {
+      "id": "U077",
+      "name": "User 77",
+      "email": "user77@gmail.com"
+    },
+    {
+      "id": "U078",
+      "name": "User 78",
+      "email": "user78@gmail.com"
+    },
+    {
+      "id": "U079",
+      "name": "User 79",
+      "email": "user79@gmail.com"
+    },
+    {
+      "id": "U080",
+      "name": "User 80",
+      "email": "user80@gmail.com"
+    },
+    {
+      "id": "U081",
+      "name": "User 81",
+      "email": "user81@gmail.com"
+    },
+    {
+      "id": "U082",
+      "name": "User 82",
+      "email": "user82@gmail.com"
+    },
+    {
+      "id": "U083",
+      "name": "User 83",
+      "email": "user83@gmail.com"
+    },
+    {
+      "id": "U084",
+      "name": "User 84",
+      "email": "user84@gmail.com"
+    },
+    {
+      "id": "U085",
+      "name": "User 85",
+      "email": "user85@gmail.com"
+    },
+    {
+      "id": "U086",
+      "name": "User 86",
+      "email": "user86@gmail.com"
+    },
+    {
+      "id": "U087",
+      "name": "User 87",
+      "email": "user87@gmail.com"
+    },
+    {
+      "id": "U088",
+      "name": "User 88",
+      "email": "user88@gmail.com"
+    },
+    {
+      "id": "U089",
+      "name": "User 89",
+      "email": "user89@gmail.com"
+    },
+    {
+      "id": "U090",
+      "name": "User 90",
+      "email": "user90@gmail.com"
+    },
+    {
+      "id": "U091",
+      "name": "User 91",
+      "email": "user91@gmail.com"
+    },
+    {
+      "id": "U092",
+      "name": "User 92",
+      "email": "user92@gmail.com"
+    },
+    {
+      "id": "U093",
+      "name": "User 93",
+      "email": "user93@gmail.com"
+    },
+    {
+      "id": "U094",
+      "name": "User 94",
+      "email": "user94@gmail.com"
+    },
+    {
+      "id": "U095",
+      "name": "User 95",
+      "email": "user95@gmail.com"
+    },
+    {
+      "id": "U096",
+      "name": "User 96",
+      "email": "user96@gmail.com"
+    },
+    {
+      "id": "U097",
+      "name": "User 97",
+      "email": "user97@gmail.com"
+    },
+    {
+      "id": "U098",
+      "name": "User 98",
+      "email": "user98@gmail.com"
+    },
+    {
+      "id": "U099",
+      "name": "User 99",
+      "email": "user99@gmail.com"
+    },
+    {
+      "id": "U100",
+      "name": "User 100",
+      "email": "user100@gmail.com"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

@@ -1,0 +1,28 @@
+.card{
+    height: 300px;
+    width: 400px;
+    border: 1px solid black;
+}
+.card img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+h1{
+    text-align: center;
+    background-color: black;
+    color: orange;
+}
+
+img:hover{
+    transform: scale(1,2);
+    transform: 0.5s;
+    filter: blur(2px);
+    cursor: pointer;
+}
+
+.content{
+    position: absolute;
+    top: 300px;
+    color: white;
+}
